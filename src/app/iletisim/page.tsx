@@ -32,7 +32,7 @@ export default function IletisimPage() {
             <span className="text-[#a1a4a5] text-[13px] tracking-[0.05em]">İLETİŞİM</span>
           </div>
           <h1
-            className="text-[48px] md:text-[72px] font-[400] leading-[1] tracking-[-0.05em] text-white mb-6"
+            className="text-[36px] md:text-[56px] font-[400] leading-[1.1] tracking-[-0.05em] text-white mb-6"
             style={{ fontFamily: "var(--font-display)" }}
           >
             Hayallerinizi<br />
