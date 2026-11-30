@@ -34,7 +34,7 @@ export default function ProjelerPage() {
             <span className="text-[#a1a4a5] text-[13px] tracking-[0.05em]">PROJELERİMİZ</span>
           </div>
           <h1
-            className="text-[48px] md:text-[72px] font-[400] leading-[1] tracking-[-0.05em] text-white mb-6"
+            className="text-[36px] md:text-[56px] font-[400] leading-[1.1] tracking-[-0.05em] text-white mb-6"
             style={{ fontFamily: "var(--font-display)" }}
           >
             Mevcut
@@ -68,7 +68,7 @@ export default function ProjelerPage() {
                     </span>
                     <span className="text-[#3b9eff] text-[12px] font-medium">{project.status}</span>
                   </div>
-                  <h2 className="text-white font-medium text-[16px] mb-2 group-hover:text-[#f0f0f0]">
+                  <h2 className="text-white font-medium text-[20px] leading-[1.35] mb-2 group-hover:text-[#f0f0f0]">
                     {project.title}
                   </h2>
                   <p className="text-[#a1a4a5] text-[14px] leading-[1.6] mb-4">
@@ -93,7 +93,7 @@ export default function ProjelerPage() {
       {/* CTA */}
       <section className="py-[80px] bg-black border-t border-[#292d30]">
         <div className="max-w-[1200px] mx-auto px-6 text-center">
-          <h2 className="text-[36px] font-[400] text-white mb-4" style={{ fontFamily: "var(--font-display)" }}>
+          <h2 className="text-[28px] md:text-[36px] leading-[1.25] font-[400] text-white mb-4" style={{ fontFamily: "var(--font-display)" }}>
             Projelerimiz Hakkında Bilgi Alın
           </h2>
           <p className="text-[#a1a4a5] text-[16px] mb-8">Geliştirdiğimiz kentsel dönüşüm süreçleri hakkında detaylı bilgi almak için bizimle iletişime geçebilirsiniz.</p>
