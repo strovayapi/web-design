@@ -44,7 +44,7 @@ export default function HizmetlerPage() {
             <span className="text-[#a1a4a5] text-[13px] tracking-[0.05em]">HİZMETLERİMİZ</span>
           </div>
           <h1
-            className="text-[48px] md:text-[72px] font-[400] leading-[1] tracking-[-0.05em] text-white mb-6 max-w-[700px]"
+            className="text-[36px] md:text-[56px] font-[400] leading-[1.1] tracking-[-0.05em] text-white mb-6 max-w-[700px]"
             style={{ fontFamily: "var(--font-display)" }}
           >
             Nitelikli ve Güvenilir
@@ -93,7 +93,7 @@ export default function HizmetlerPage() {
       {/* CTA */}
       <section className="py-[80px] bg-black border-t border-[#292d30]">
         <div className="max-w-[1200px] mx-auto px-6 text-center">
-          <h2 className="text-[36px] font-[400] text-white mb-4" style={{ fontFamily: "var(--font-display)" }}>
+          <h2 className="text-[28px] md:text-[36px] leading-[1.25] font-[400] text-white mb-4" style={{ fontFamily: "var(--font-display)" }}>
             Projeniz için görüşelim
           </h2>
           <p className="text-[#a1a4a5] text-[16px] mb-8">Kentsel dönüşüm ve konut projelerimiz hakkında detaylı bilgi almak için bizimle iletişime geçin.</p>
