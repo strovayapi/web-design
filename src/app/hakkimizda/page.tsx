@@ -18,7 +18,7 @@ export default function HakkimizdaPage() {
         {/* Sayfa Başlığı */}
         <div className="border-b border-[#292d30] pb-6 mb-10">
           <h1
-            className="text-[48px] md:text-[72px] font-[400] leading-[1] tracking-[-0.05em] text-white"
+            className="text-[36px] md:text-[56px] font-[400] leading-[1.1] tracking-[-0.05em] text-white"
             style={{ fontFamily: "var(--font-display)" }}
           >
             Hakkımızda
@@ -51,7 +51,7 @@ export default function HakkimizdaPage() {
         {/* Alt Kısım Hızlı İletişim Butonu */}
         <div className="mt-12 p-6 bg-[#121416] border border-[#292d30] rounded-[8px] flex flex-col sm:flex-row items-center justify-between gap-4">
           <div>
-            <h3 className="text-white font-medium text-[16px]">Projelerimiz hakkında bilgi almak ister misiniz?</h3>
+            <h2 className="text-white font-medium text-[20px] leading-[1.35]">Projelerimiz hakkında bilgi almak ister misiniz?</h2>
             <p className="text-[#a1a4a5] text-[14px]">Uzman ekibimizle hemen iletişime geçebilirsiniz.</p>
           </div>
           <Link
