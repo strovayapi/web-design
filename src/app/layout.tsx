@@ -26,10 +26,10 @@ export const metadata: Metadata = {
   description:
     "Strova İnşaat; İstanbul Bağcılar ve Güneşli başta olmak üzere kentsel dönüşüm, kat karşılığı ve ücret karşılığı bina yapımı, anahtar teslim konut projeleri ile mevcut yapılarda iç ve dış cephe inşaat işleri yürüten inşaat ve müteahhitlik firmasıdır.",
   icons: {
-    icon: [{ url: "/strova32x32.svg", type: "image/svg+xml" }],
-    shortcut: "/strova32x32.svg",
-    apple: "/strova32x32.svg",
-  },
+  icon: [{ url: "/icon.svg", type: "image/svg+xml", sizes: "any" }],
+  shortcut: "/icon.svg",
+  apple: "/icon.svg",
+},
   keywords: [
     "inşaat", "kentsel dönüşüm", "yapı", "bina", "yapım", "yıkım",
     "konut projesi", "konut yapımı", "dış cephe", "iç ve dış cephe inşaat işleri", "tadilat",
